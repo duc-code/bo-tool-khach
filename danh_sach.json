@@ -1,0 +1,254 @@
+{
+ "goi": {
+  "ai-doc-man-hinh": {
+   "bieu_tuong": "🤖",
+   "co": 160565,
+   "file": [
+    {
+     "f": "goi/ai-doc-man-hinh-08bc4129-f8ab0e.0",
+     "sha": "388dcb52742176166c9e56bd1672f1485d2ff33d6024b5464695a8aaa4c69e5c"
+    }
+   ],
+   "ma": "08bc41291d7369e8",
+   "mo_ta": "Đọc chữ, nút trên màn hình rồi bấm và gõ thay người. Phần lõi cho tool đăng bài và tool làm việc theo chỉ đạo.",
+   "ten": "TOOL AI ĐỌC MÀN HÌNH"
+  },
+  "bo-nao-chung": {
+   "bieu_tuong": "🧰",
+   "co": 14587,
+   "file": [
+    {
+     "f": "goi/bo-nao-chung-49820e2e-f041db.0",
+     "sha": "c41186ddbb9ce40aa712de66bef2aa3dea79ee6f82dc6cf1f4208122faf31535"
+    }
+   ],
+   "ma": "49820e2e8646a569",
+   "mo_ta": "Kho kịch bản thao tác dùng chung.",
+   "ten": "BỘ NÃO CHUNG"
+  },
+  "chinh-sua-anh-tu-dong": {
+   "bieu_tuong": "🖼",
+   "co": 82319,
+   "file": [
+    {
+     "f": "goi/chinh-sua-anh-tu-dong-d43a8892-95a6a3.0",
+     "sha": "f6c9b979bd7c5d7e600d3a45614313287c9ffb6d4ecdbd95a620f4e8b492bc02"
+    }
+   ],
+   "ma": "d43a88928debb7e3",
+   "mo_ta": "Chỉnh đẹp ảnh và video hàng loạt, chạy ngay trên máy, không cần mạng.",
+   "ten": "TOOL CHỈNH SỬA ẢNH TỰ ĐỘNG"
+  },
+  "dang-bai": {
+   "bieu_tuong": "📝",
+   "co": 394524,
+   "file": [
+    {
+     "f": "goi/dang-bai-41f9061c-9234a2.0",
+     "sha": "f6da741758a8962b37be5a5d44a6b73888e0855552f57f7c73a63fe869b1887b"
+    }
+   ],
+   "ma": "41f9061c5db950e7",
+   "mo_ta": "Đăng video lên YouTube, Fanpage, Facebook, TikTok, Threads, Instagram bằng Chrome trên máy.",
+   "ten": "TOOL ĐĂNG BÀI"
+  },
+  "edit-video-chuyen-nghiep": {
+   "bieu_tuong": "🎬",
+   "co": 91502133,
+   "file": [
+    {
+     "f": "goi/edit-video-chuyen-nghiep-5bcab222-7e5e20.0",
+     "sha": "1927f04be1021cb39303abc8e28c5ea0a59fa2c1587b9da6fe51ac56187931b9"
+    },
+    {
+     "f": "goi/edit-video-chuyen-nghiep-5bcab222-7e5e20.1",
+     "sha": "77773a063dd66dbd5f8e31098509f604d6a8b5a72a58ffe82465d1814a967404"
+    },
+    {
+     "f": "goi/edit-video-chuyen-nghiep-5bcab222-7e5e20.2",
+     "sha": "cd3bfb6b18c8a8c3784db96f929f961a806f93b4c7ed01e34a2a609e1345e72f"
+    }
+   ],
+   "ma": "5bcab222c0f8bab6",
+   "mo_ta": "Tạo video dọc tự động: cảnh, lời đọc, chữ, hiệu ứng, nhạc nền.",
+   "ten": "TOOL EDIT VIDEO - CHUYÊN NGHIỆP"
+  },
+  "lam-viec-theo-chi-dao": {
+   "bieu_tuong": "📋",
+   "co": 22472,
+   "file": [
+    {
+     "f": "goi/lam-viec-theo-chi-dao-2c9a5a32-d017cd.0",
+     "sha": "9a50294cfdb6e84deff9bb49162490a997e82bcba514f73c2bc767d0dac0c9d3"
+    }
+   ],
+   "ma": "2c9a5a32afa07dc6",
+   "mo_ta": "Ra lệnh bằng lời, chạy kịch bản thao tác trên máy và xem lại từng lần chạy.",
+   "ten": "TOOL LÀM VIỆC THEO CHỈ ĐẠO"
+  },
+  "theo-doi-thao-tac": {
+   "bieu_tuong": "👁",
+   "co": 64636,
+   "file": [
+    {
+     "f": "goi/theo-doi-thao-tac-101ba7cf-b1d26f.0",
+     "sha": "4ea8e25a62cd4fdde2abf9e31e4b5c5a5c861879d5917e3d57460ca539eb0aba"
+    }
+   ],
+   "ma": "101ba7cfa3e30722",
+   "mo_ta": "Ghi lại thao tác chuột, phím của bạn rồi gom việc lặp lại thành sơ đồ, không cần mạng.",
+   "ten": "TOOL THEO DÕI THAO TÁC"
+  },
+  "tu-khoi-dong": {
+   "bieu_tuong": "⏻",
+   "co": 23682,
+   "file": [
+    {
+     "f": "goi/tu-khoi-dong-52a3f0e3-826834.0",
+     "sha": "ed2740ce4a7cbef48f4b63c6582868d7192a241a73fb8f08831504778be0feab"
+    }
+   ],
+   "ma": "52a3f0e30b4f9610",
+   "mo_ta": "Khởi động lại phần mềm theo giờ và hẹn giờ tắt máy.",
+   "ten": "TOOL TỰ KHỞI ĐỘNG"
+  }
+ },
+ "tool": {
+  "ai-doc-man-hinh": {
+   "goi": [
+    "ai-doc-man-hinh",
+    "bo-nao-chung"
+   ],
+   "id": "ai-doc-man-hinh",
+   "khoa": "E7tcctUt8yYioYYq+bSF2ERiSsaVBOrGAx+CVsTg+KOUFdvZE5+J7jjlQWHc/EX0VC12y4pE2wzuJp5XhfEJ7Ey4ouM+gKQ+tlvCxqh0cJZ03murhofD7QoQj22pKxRshWupG+z58RERf+3UeaNhmlMS/8OFUtGsJS+I3QWVsh0H5zNieAChKn7prGJKU+AQ6QAIUt+qJbAKkB5Ts4Dd",
+   "muoi": "ZXlTzBPYmo/vPB9+1YmqoA==",
+   "thu_vien": [
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "Pillow==12.3.0",
+    "pyautogui==0.9.54",
+    "pyperclip==1.9.0",
+    "rapidocr-onnxruntime==1.4.4",
+    "uiautomation==2.0.29",
+    "winrt-runtime==3.2.1",
+    "winrt-Windows.Media.Ocr==3.2.1",
+    "winrt-Windows.Graphics.Imaging==3.2.1",
+    "winrt-Windows.Storage.Streams==3.2.1",
+    "winrt-Windows.Foundation==3.2.1",
+    "winrt-Windows.Foundation.Collections==3.2.1",
+    "winrt-Windows.Globalization==3.2.1"
+   ]
+  },
+  "chinh-sua-anh-tu-dong": {
+   "goi": [
+    "chinh-sua-anh-tu-dong"
+   ],
+   "id": "chinh-sua-anh-tu-dong",
+   "khoa": "/1QOIRshbGI+O9MyThhT1WhWtVKA/oYnHwMgmfDkCThvR4mzPCro99TokD8JJ6jK+Jg/kCjLf9CkHItwJ8DTsQjRFJJUsnNMpb+E4lPlKPMS2U+vg9ADcGkLteioagvXtcQHNHA=",
+   "muoi": "umaZeaY53p9u7UK9MEa+/w==",
+   "thu_vien": [
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4"
+   ]
+  },
+  "dang-bai": {
+   "goi": [
+    "dang-bai",
+    "ai-doc-man-hinh",
+    "bo-nao-chung"
+   ],
+   "id": "dang-bai",
+   "khoa": "c52iXCBiDwiw3w/y2gWvi/h2SWgwETPGQZldp1J8gmwgmGix0dtIULWBLb+ROekad4XX0Vh979bfAO+Vu2QA6hVlyWPZPnnA3tHOxpeuMTmDaS/cRmAIusFWDbfbXfr3Oxh0qFXn+p+dLNgN7wghZYLriQ8CpOCw3AOo7YovSkjLEzle9qr+Lt9B3KeLaZCqBgA3mQjJJWqR+IqcXiaXa1hwprtY3gd4IdNh2qtuFPKSgmQ+C1+j22TQD5mcyYhGYXCrHh8P4xD9ojGgm0NedejW/Yw1O3n0Vb06",
+   "muoi": "genv4WuB6HWT5pB+mZ/faQ==",
+   "thu_vien": [
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "openpyxl==3.1.5",
+    "Pillow==12.3.0",
+    "pyautogui==0.9.54",
+    "PyGetWindow==0.0.9",
+    "pyperclip==1.9.0",
+    "uiautomation==2.0.29",
+    "rapidocr-onnxruntime==1.4.4",
+    "winrt-runtime==3.2.1",
+    "winrt-Windows.Media.Ocr==3.2.1",
+    "winrt-Windows.Graphics.Imaging==3.2.1",
+    "winrt-Windows.Storage.Streams==3.2.1",
+    "winrt-Windows.Foundation==3.2.1",
+    "winrt-Windows.Foundation.Collections==3.2.1",
+    "winrt-Windows.Globalization==3.2.1"
+   ]
+  },
+  "edit-video-chuyen-nghiep": {
+   "goi": [
+    "edit-video-chuyen-nghiep"
+   ],
+   "id": "edit-video-chuyen-nghiep",
+   "khoa": "j996ERcpxfd6uGAwTxUskPUUXHoW919HPfW2DRh3461xh+ZnPhyiNBXYqVTX/TmVhph5aheHWNzW7ru55hWkWMocgY0mm3BoI7YtbIlW9vo1B+OUmbLpt6bVFFggY5dFckEYMddQ91k=",
+   "muoi": "qBgXuiXynMSMU7taBzflqw==",
+   "thu_vien": [
+    "pillow==12.3.0",
+    "numpy==1.26.4",
+    "soundfile==0.14.0",
+    "edge-tts==7.4.2",
+    "requests==2.32.4",
+    "better-bing-image-downloader==5.0.0"
+   ]
+  },
+  "lam-viec-theo-chi-dao": {
+   "goi": [
+    "lam-viec-theo-chi-dao",
+    "ai-doc-man-hinh",
+    "bo-nao-chung"
+   ],
+   "id": "lam-viec-theo-chi-dao",
+   "khoa": "9KwCG9CibEQldi0hbdHDraxpBOViTeZAc2zKKdrzGb/YN9jLzoacIt9bEN9zT+IPQRbs0e+ObbTUYmIQZApAukcML5Kmskbf6BaaVOf48c123VvDxtyTbRKMEqOOlChG2Vbw1fpOt3RIPNWnrLVdxK/P1jTLHFYAA11JF5nB+pN8wDIUxxANqFTauczXtud/ySBtMN5E7FE09+ZRfhB2BgVhn7l/IsxErslWMFw3Qqu4cPtlK/AyBIMkhR5vSAcGXORzND1Yf1MeEHhbA5KDr7QQ61GDg6wbJXAiDTG7qQ3BddxPEjNwHA==",
+   "muoi": "oUD+QxlRX/3p9Ve7yrxh2g==",
+   "thu_vien": [
+    "Pillow==12.3.0",
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "pyautogui==0.9.54",
+    "pyperclip==1.9.0",
+    "rapidocr-onnxruntime==1.4.4",
+    "uiautomation==2.0.29",
+    "winrt-runtime==3.2.1",
+    "winrt-Windows.Media.Ocr==3.2.1",
+    "winrt-Windows.Graphics.Imaging==3.2.1",
+    "winrt-Windows.Storage.Streams==3.2.1",
+    "winrt-Windows.Foundation==3.2.1",
+    "winrt-Windows.Foundation.Collections==3.2.1",
+    "winrt-Windows.Globalization==3.2.1"
+   ]
+  },
+  "theo-doi-thao-tac": {
+   "goi": [
+    "theo-doi-thao-tac"
+   ],
+   "id": "theo-doi-thao-tac",
+   "khoa": "APbt4nMcbocFEDL8L/Y0IXn1Q6bOviBJ9vBZWCQh7dTQYajOTeczwc3uVmp48/Ei0Ilw46HCJXivVIoKE4W6iqLUnU/IJfP3n3ssLHCNSQWWwl5nI1yLv1x/5En6KJydDQ==",
+   "muoi": "Zv19my2q5fD9fOWXnsQJAg==",
+   "thu_vien": [
+    "comtypes==1.4.13",
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "Pillow==12.3.0",
+    "psutil==7.0.0",
+    "pynput==1.8.1",
+    "pywin32==310"
+   ]
+  },
+  "tu-khoi-dong": {
+   "goi": [
+    "tu-khoi-dong"
+   ],
+   "id": "tu-khoi-dong",
+   "khoa": "aN23sWSC2/FGRXOaPASUTE2kjGKlIcVCXpWRkja4VOhTDcpC/hz98cwFn0xxyEWxhK3t3JiE3LhyW9MnsRNIUOER7NQWvGGY08wqKVAXtzN7fVD3+Tj6SgD1Urs=",
+   "muoi": "EYfzm3UUuOOV6+G4bYqOMQ==",
+   "thu_vien": [
+    "Pillow==12.3.0",
+    "pystray"
+   ]
+  }
+ }
+}
