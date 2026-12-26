@@ -1,0 +1,345 @@
+{
+ "bo_cai": [
+  "python-nhung",
+  "ffmpeg-nhung",
+  "tool-tong",
+  "ai-doc-man-hinh",
+  "bo-nao-chung",
+  "ai-local"
+ ],
+ "goi": {
+  "ai-doc-man-hinh": {
+   "bieu_tuong": "🤖",
+   "co": 326743,
+   "file": [
+    {
+     "f": "goi/ai-doc-man-hinh-250e94ee-cb3dc4.0",
+     "sha": "7c7764f3284a66b375287525e048633f704c2e3ce6e26779114e56e52baadecb"
+    }
+   ],
+   "ma": "250e94eeaab86a41",
+   "mo_ta": "Đọc chữ, nút trên màn hình rồi bấm và gõ thay người. Phần lõi cho tool đăng bài và AI Local.",
+   "ten": "TOOL AI ĐỌC MÀN HÌNH"
+  },
+  "ai-local": {
+   "bieu_tuong": "🤖",
+   "co": 52395,
+   "file": [
+    {
+     "f": "goi/ai-local-85728106-399779.0",
+     "sha": "1a401f08a1ec1c87e6b83c76a7e9318a456689d4d10a22fdcd5db0846a44fce8"
+    }
+   ],
+   "ma": "857281068264ec58",
+   "mo_ta": "Khung chat AI chạy trong máy: nói chuyện, mở app, đọc và sửa file, chạy kịch bản thao tác. Nội dung không gửi ra ngoài.",
+   "ten": "TOOL AI LOCAL"
+  },
+  "bo-nao-chung": {
+   "bieu_tuong": "🧰",
+   "co": 20034,
+   "file": [
+    {
+     "f": "goi/bo-nao-chung-1716a222-7d60e4.0",
+     "sha": "16df7b6ca828ea9715e9fcbbc97924f65447e158757a44ef27da22dd0e3b920a"
+    }
+   ],
+   "ma": "1716a2225dba153c",
+   "mo_ta": "Kho kịch bản thao tác dùng chung.",
+   "ten": "BỘ NÃO CHUNG"
+  },
+  "chinh-sua-anh-tu-dong": {
+   "bieu_tuong": "🖼",
+   "co": 92774,
+   "file": [
+    {
+     "f": "goi/chinh-sua-anh-tu-dong-ee710605-10340e.0",
+     "sha": "8977b67431aa23ec04640d3491f3fc7f385477fc959f20354d7ab2361dc01b33"
+    }
+   ],
+   "ma": "ee710605c0b814d5",
+   "mo_ta": "Chỉnh đẹp ảnh và video hàng loạt, chạy ngay trên máy, không cần mạng.",
+   "ten": "TOOL CHỈNH SỬA ẢNH TỰ ĐỘNG"
+  },
+  "dang-bai": {
+   "bieu_tuong": "📝",
+   "co": 605441,
+   "file": [
+    {
+     "f": "goi/dang-bai-5d22012c-2c267e.0",
+     "sha": "24e5aa6d89271b5f093be8a12668a451bb267f3949b564bafe66f2f99b7b53cb"
+    }
+   ],
+   "ma": "5d22012c63df2245",
+   "mo_ta": "Đăng video lên YouTube, Fanpage, Facebook, TikTok, Threads, Instagram bằng Chrome trên máy.",
+   "ten": "TOOL ĐĂNG BÀI"
+  },
+  "edit-video-chuyen-nghiep": {
+   "bieu_tuong": "🎬",
+   "co": 92832522,
+   "file": [
+    {
+     "f": "goi/edit-video-chuyen-nghiep-83cc1317-d98e56.0",
+     "sha": "685820ee315c8572437717c0f57c95069b0d185e6e368716a773de5c59ec96bb"
+    },
+    {
+     "f": "goi/edit-video-chuyen-nghiep-83cc1317-d98e56.1",
+     "sha": "1a7613ed464db458963b668c9bf0ed4f103031de76f434f66cc13bf036e89164"
+    },
+    {
+     "f": "goi/edit-video-chuyen-nghiep-83cc1317-d98e56.2",
+     "sha": "aa868b9f7e75841331b38ac252bb33dd94bb7695ca58e9a6b3b376b8dba2e889"
+    }
+   ],
+   "ma": "83cc131725caab10",
+   "mo_ta": "Tạo video dọc tự động: cảnh, lời đọc, chữ, hiệu ứng, nhạc nền.",
+   "ten": "TOOL EDIT VIDEO - CHUYÊN NGHIỆP"
+  },
+  "ffmpeg-nhung": {
+   "bieu_tuong": "📦",
+   "co": 164015818,
+   "file": [
+    {
+     "f": "goi/ffmpeg-nhung-cd6587d7-b9e220.0",
+     "sha": "4da043e0de2147878a856314754a3a90ffc9cc8cf64c85b984783fcd1fcc0a1c"
+    },
+    {
+     "f": "goi/ffmpeg-nhung-cd6587d7-b9e220.1",
+     "sha": "d6f4ae9b988b90f933449d00de803b3c9aca4f163a3bb4455b21420988997a98"
+    },
+    {
+     "f": "goi/ffmpeg-nhung-cd6587d7-b9e220.2",
+     "sha": "a9a21227f51447de9f986b6488e2520bac103e6265d5d33298cacbee3ceaef1e"
+    },
+    {
+     "f": "goi/ffmpeg-nhung-cd6587d7-b9e220.3",
+     "sha": "00a6021b26e7ce7d66de24ba8c4f4191f25f8c425fd308995cb54007e62349b3"
+    }
+   ],
+   "ma": "cd6587d76b2bae20",
+   "mo_ta": "",
+   "ten": "ffmpeg_nhung"
+  },
+  "python-nhung": {
+   "bieu_tuong": "📦",
+   "co": 132098251,
+   "file": [
+    {
+     "f": "goi/python-nhung-abb6895c-d2e3ba.0",
+     "sha": "a9cb70e1eb7831dfca5a49702aacfea5d8759e38e3c23e79618078edd1dab409"
+    },
+    {
+     "f": "goi/python-nhung-abb6895c-d2e3ba.1",
+     "sha": "0fda9f79a0ac6d07d476ed59511336441da1c24bf5e809231a16bae9d12a7f5b"
+    },
+    {
+     "f": "goi/python-nhung-abb6895c-d2e3ba.2",
+     "sha": "ead7dfe56a04c1e286afa1189c20dc2c4ca7e832d3eea1e78f9e8f264f9ae3e8"
+    },
+    {
+     "f": "goi/python-nhung-abb6895c-d2e3ba.3",
+     "sha": "b3ce70519f6883c7c8bf2c4f634102f4c719404d51008e4141ed1255308f624b"
+    }
+   ],
+   "ma": "abb6895c1a203ca8",
+   "mo_ta": "",
+   "ten": "python_nhung"
+  },
+  "theo-doi-thao-tac": {
+   "bieu_tuong": "👁",
+   "co": 74404,
+   "file": [
+    {
+     "f": "goi/theo-doi-thao-tac-87c5e4da-0ac146.0",
+     "sha": "4954682253fac26eae1219ebdaedf3a21f8307738389bc8f4ce7d10c86861ac9"
+    }
+   ],
+   "ma": "87c5e4daccd60c9c",
+   "mo_ta": "Ghi lại thao tác chuột, phím của bạn rồi gom việc lặp lại thành sơ đồ, không cần mạng.",
+   "ten": "TOOL THEO DÕI THAO TÁC"
+  },
+  "tool-tong": {
+   "bieu_tuong": "📦",
+   "co": 144537,
+   "file": [
+    {
+     "f": "goi/tool-tong-bee38a56-6aa684.0",
+     "sha": "f8e1303f245ea9f747a60af66f96a9043cebca8efe0f83c8bef1dc6f8a3bc15e"
+    }
+   ],
+   "ma": "bee38a56f0afd232",
+   "mo_ta": "",
+   "ten": "TOOL"
+  },
+  "tu-khoi-dong": {
+   "bieu_tuong": "⏻",
+   "co": 33176,
+   "file": [
+    {
+     "f": "goi/tu-khoi-dong-4052c120-96ab87.0",
+     "sha": "80720840b74cd0f373124e550f7dc57769aa7058f7c0b44ada9b514622d4d8c9"
+    }
+   ],
+   "ma": "4052c12001e3945f",
+   "mo_ta": "Khởi động lại phần mềm theo giờ và hẹn giờ tắt máy.",
+   "ten": "TOOL TỰ KHỞI ĐỘNG"
+  }
+ },
+ "thu_vien_bo_cai": [
+  "comtypes==1.4.13",
+  "edge-tts==7.4.2",
+  "Pillow==12.3.0",
+  "psutil==7.0.0",
+  "uiautomation==2.0.29",
+  "pywin32==310",
+  "opencv-python==4.11.0.86",
+  "numpy==1.26.4",
+  "openpyxl==3.1.5",
+  "pyautogui==0.9.54",
+  "pyperclip==1.9.0",
+  "rapidocr-onnxruntime==1.4.4",
+  "winrt-runtime==3.2.1",
+  "winrt-Windows.Media.Ocr==3.2.1",
+  "winrt-Windows.Graphics.Imaging==3.2.1",
+  "winrt-Windows.Storage.Streams==3.2.1",
+  "winrt-Windows.Foundation==3.2.1",
+  "winrt-Windows.Foundation.Collections==3.2.1",
+  "winrt-Windows.Globalization==3.2.1"
+ ],
+ "tool": {
+  "ai-doc-man-hinh": {
+   "goi": [
+    "ai-doc-man-hinh",
+    "bo-nao-chung"
+   ],
+   "id": "ai-doc-man-hinh",
+   "thu_vien": [
+    "comtypes==1.4.13",
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "openpyxl==3.1.5",
+    "Pillow==12.3.0",
+    "psutil==7.0.0",
+    "pyautogui==0.9.54",
+    "pyperclip==1.9.0",
+    "rapidocr-onnxruntime==1.4.4",
+    "uiautomation==2.0.29",
+    "pywin32==310",
+    "winrt-runtime==3.2.1",
+    "winrt-Windows.Media.Ocr==3.2.1",
+    "winrt-Windows.Graphics.Imaging==3.2.1",
+    "winrt-Windows.Storage.Streams==3.2.1",
+    "winrt-Windows.Foundation==3.2.1",
+    "winrt-Windows.Foundation.Collections==3.2.1",
+    "winrt-Windows.Globalization==3.2.1"
+   ]
+  },
+  "ai-local": {
+   "goi": [
+    "ai-local",
+    "ai-doc-man-hinh",
+    "bo-nao-chung"
+   ],
+   "id": "ai-local",
+   "thu_vien": [
+    "Pillow==12.3.0",
+    "psutil==7.0.0",
+    "comtypes==1.4.13",
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "openpyxl==3.1.5",
+    "pyautogui==0.9.54",
+    "pyperclip==1.9.0",
+    "rapidocr-onnxruntime==1.4.4",
+    "uiautomation==2.0.29",
+    "pywin32==310",
+    "winrt-runtime==3.2.1",
+    "winrt-Windows.Media.Ocr==3.2.1",
+    "winrt-Windows.Graphics.Imaging==3.2.1",
+    "winrt-Windows.Storage.Streams==3.2.1",
+    "winrt-Windows.Foundation==3.2.1",
+    "winrt-Windows.Foundation.Collections==3.2.1",
+    "winrt-Windows.Globalization==3.2.1"
+   ]
+  },
+  "chinh-sua-anh-tu-dong": {
+   "goi": [
+    "chinh-sua-anh-tu-dong",
+    "ffmpeg-nhung"
+   ],
+   "id": "chinh-sua-anh-tu-dong",
+   "thu_vien": [
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4"
+   ]
+  },
+  "dang-bai": {
+   "goi": [
+    "dang-bai",
+    "ai-doc-man-hinh",
+    "bo-nao-chung"
+   ],
+   "id": "dang-bai",
+   "thu_vien": [
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "openpyxl==3.1.5",
+    "Pillow==12.3.0",
+    "pyautogui==0.9.54",
+    "PyGetWindow==0.0.9",
+    "pyperclip==1.9.0",
+    "uiautomation==2.0.29",
+    "comtypes==1.4.13",
+    "psutil==7.0.0",
+    "rapidocr-onnxruntime==1.4.4",
+    "pywin32==310",
+    "winrt-runtime==3.2.1",
+    "winrt-Windows.Media.Ocr==3.2.1",
+    "winrt-Windows.Graphics.Imaging==3.2.1",
+    "winrt-Windows.Storage.Streams==3.2.1",
+    "winrt-Windows.Foundation==3.2.1",
+    "winrt-Windows.Foundation.Collections==3.2.1",
+    "winrt-Windows.Globalization==3.2.1"
+   ]
+  },
+  "edit-video-chuyen-nghiep": {
+   "goi": [
+    "edit-video-chuyen-nghiep",
+    "ffmpeg-nhung"
+   ],
+   "id": "edit-video-chuyen-nghiep",
+   "thu_vien": [
+    "pillow==12.3.0",
+    "numpy==1.26.4",
+    "soundfile==0.14.0",
+    "edge-tts==7.4.2",
+    "requests==2.32.4",
+    "better-bing-image-downloader==5.0.0"
+   ]
+  },
+  "theo-doi-thao-tac": {
+   "goi": [
+    "theo-doi-thao-tac"
+   ],
+   "id": "theo-doi-thao-tac",
+   "thu_vien": [
+    "comtypes==1.4.13",
+    "opencv-python==4.11.0.86",
+    "numpy==1.26.4",
+    "Pillow==12.3.0",
+    "psutil==7.0.0",
+    "pynput==1.8.1",
+    "pywin32==310"
+   ]
+  },
+  "tu-khoi-dong": {
+   "goi": [
+    "tu-khoi-dong"
+   ],
+   "id": "tu-khoi-dong",
+   "thu_vien": [
+    "Pillow==12.3.0",
+    "pystray"
+   ]
+  }
+ }
+}
